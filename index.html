@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mileidy Salão Perucas de Luxo</title>
+<meta name="description" content="Venda e personalização de perucas, tranças, penteados para noivas e manicure.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <a href="#topo" class="marca">Mileidy</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav"><a href="#perucas">Perucas</a><a href="#videos">Vídeos</a><a href="#servicos">Serviços</a><a href="#marcar">Marcar</a></nav>
+</header>
+<main id="topo">
+  <section class="hero"><div class="brilhos" aria-hidden="true"></div>
+    <div>
+      <img class="logo" src="img/logo.jpg" alt="Logótipo Mileidy">
+      <h1>Autoestima que transforma</h1>
+      <p>Salão de perucas de luxo: venda, personalização e tratamento, além de tranças, noivas e manicure.</p>
+      <a class="botao" href="#perucas">Ver perucas</a>
+      <a class="botao claro" data-wa="Olá! Quero fazer uma marcação.">Falar no WhatsApp</a>
+    </div>
+    <img class="foto" src="img/hero.jpg" alt="Peruca preta lisa e longa">
+  </section>
+  <div class="faixa" aria-hidden="true"><div></div></div>
+  <section id="perucas">
+    <h2>As nossas perucas</h2>
+    <p class="intro">Escolha o estilo e encomende pelo WhatsApp.</p>
+    <div id="filtros"></div>
+    <div id="grelha"></div>
+  </section>
+  <section id="videos">
+    <h2>Trabalhos em vídeo</h2>
+    <p class="intro">Toque num vídeo para ver o resultado.</p>
+    <div id="galeria"></div>
+  </section>
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <ul>
+      <li>Aplicação de costura</li><li>Lavagem de cabelo</li><li>Penteados para noivas</li><li>Personalização de peruca</li>
+      <li>Tratamento de perucas</li><li>Todo o tipo de trança</li><li>Manicure</li><li>Venda de peruca</li>
+    </ul>
+  </section>
+  <section id="marcar">
+    <h2>Faça a sua marcação</h2>
+    <form id="form">
+      <label>Nome<input name="nome" required maxlength="60"></label>
+      <label>Telefone<input name="telefone" type="tel" required maxlength="20"></label>
+      <label>Serviço<select name="servico"></select></label>
+      <label>Data<input name="data" type="date" required></label>
+      <button class="botao">Enviar pelo WhatsApp</button>
+    </form>
+  </section>
+</main>
+<footer>
+  <p class="redes"><a id="facebook" target="_blank" rel="noopener">Facebook</a><a id="tiktok" target="_blank" rel="noopener">TikTok</a></p>
+  <p>Mileidy Salão Perucas de Luxo</p>
+  <p>WhatsApp <a data-wa="Olá!">927 310 539</a> · Contacto <a href="tel:+244931919312">931 919 312</a></p>
+</footer>
+<a class="flutua" data-wa="Olá!">WhatsApp</a>
+<div id="barra"></div>
+<dialog id="zoom"><img alt=""><button>Fechar</button></dialog>
+
+</body>
+</html>
